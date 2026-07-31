@@ -1,0 +1,20 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path=".gitignore" />
+    <File Path="Directory.Build.props" />
+    <File Path="Directory.Build.targets" />
+    <File Path="Directory.Packages.props" />
+    <File Path="global.json" />
+  </Folder>
+  <Folder Name="/Tests/">
+    <Project Path="UnoAppDotNet10.Tests/UnoAppDotNet10.Tests.csproj">
+      <Deploy />
+    </Project>
+    <Project Path="UnoAppDotNet10.UITests/UnoAppDotNet10.UITests.csproj">
+      <Deploy />
+    </Project>
+  </Folder>
+  <Project Path="UnoAppDotNet10/UnoAppDotNet10.csproj">
+    <Deploy />
+  </Project>
+</Solution>
